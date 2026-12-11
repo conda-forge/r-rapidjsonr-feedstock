@@ -3,7 +3,7 @@
 
 package:
   name: r-rapidjsonr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bd447155af45c812e97d2e9f25faebd4aed0acc4a11c8d002bc50549c50a448c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
